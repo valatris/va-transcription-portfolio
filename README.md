@@ -4,7 +4,7 @@
 >
 > Sumber halaman web publik: [notion-page-content.md](notion-page-content.md)
 
-> **Candidate:** Latifar (@latifarxrf)  
+> **Candidate:** Valatris (@valatris-fr)  
 > **Location:** Indonesia (GMT+7 / WIB) — Flexible overlap with US (EST/PST) & European business hours  
 > **Availability:** 20–25 hours/week (Part-Time / Contract, expandable to Full-Time)  
 > **Language Proficiency:** Native Indonesian, Professional Working English (C1 Level / TOEFL equivalent)  
@@ -107,7 +107,7 @@ Detail-oriented remote specialist bridging administrative operations, transcript
 - **Files in repo:**
   - `03-data-entry-and-processing/invoice-tracker-qc.xlsx` — the workbook (view-only link below)
   - `03-data-entry-and-processing/invoice-tracker-qc-perlu-dicek.png` — screenshot of the **Perlu Dicek** tab
-- **View-only workbook:** [invoice-tracker-qc.xlsx](https://github.com/latifarxrf/va-transcription-portfolio/raw/main/03-data-entry-and-processing/invoice-tracker-qc.xlsx) (GitHub raw download)
+- **View-only workbook:** [invoice-tracker-qc.xlsx](https://github.com/valatris/va-transcription-portfolio/raw/main/03-data-entry-and-processing/invoice-tracker-qc.xlsx) (GitHub raw download)
 - **Screenshot — Perlu Dicek tab:**
   ![Perlu Dicek](03-data-entry-and-processing/invoice-tracker-qc-perlu-dicek.png)
 
@@ -156,8 +156,7 @@ Detail-oriented remote specialist bridging administrative operations, transcript
 
 Interested in discussing how I can assist your daily workflow? Feel free to reach out directly:
 
-- **GitHub Profile:** [https://github.com/latifarxrf](https://github.com/latifarxrf)
-- **Repository Link:** [https://github.com/latifarxrf/va-transcription-portfolio](https://github.com/latifarxrf/va-transcription-portfolio)
+- **GitHub Profile:** [https://github.com/valatris-fr](https://github.com/valatris-fr)
+- **Repository Link:** [https://github.com/valatris/va-transcription-portfolio](https://github.com/valatris/va-transcription-portfolio)
 - **Email:** `farhan.nur.huda092@gmail.com`
-- **WhatsApp:** `+62 856-0485-5862` (wa.me/6285604855862)
 - **Availability:** Ready to start immediately.

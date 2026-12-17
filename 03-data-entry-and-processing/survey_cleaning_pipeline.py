@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Automated Survey Data Cleaning & Quality Control Pipeline
-Author: Latifar (@latifarxrf)
+Author: Valatris (@valatris-fr)
 Description:
     Processes raw, noisy survey responses (N=2,500).
     Performs de-duplication, speeder/careless respondent detection,

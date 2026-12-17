@@ -2,7 +2,7 @@
 
 ## Bagian 1: Profil & Posisi
 
-**Nama:** Latifar — GitHub: latifarxrf
+**Nama:** Valatris — GitHub: valatris-fr
 **Lokasi:** Indonesia (GMT+7 / WIB) — siap overlap dengan jam kerja AS (EST/PST) dan Eropa
 **Posisi:** Entry-Level Virtual Assistant, Transcription & Data Entry
 **Ketersediaan:** 20–25 jam/minggu (part-time atau kontrak), siap mulai segera
@@ -23,7 +23,7 @@
 - **Triage email 4 tingkat:** label `Urgent (Client/Revenue)`, `Action Required`, `FYI / Reference`, `Archive`.
 - **Calendar blocking:** blok deep work 90 menit di pagi hari + slot meeting eksternal yang overlap jam kerja AS, dengan buffer wajib 15 menit.
 - **Weekly digest:** ringkasan akhir minggu berisi jam meeting, action item terbuka, dan follow-up klien.
-- **File:** [email-triage-sop.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/01-virtual-assistant/email-triage-sop.md) · [executive-calendar-blocking.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/01-virtual-assistant/executive-calendar-blocking.md)
+- **File:** [email-triage-sop.md](https://github.com/valatris/va-transcription-portfolio/blob/main/01-virtual-assistant/email-triage-sop.md) · [executive-calendar-blocking.md](https://github.com/valatris/va-transcription-portfolio/blob/main/01-virtual-assistant/executive-calendar-blocking.md)
 
 ### Proyek B: Itinerary Bisnis Multi-Kota (14 Hari)
 
@@ -31,21 +31,21 @@
 - **Optimasi rute multi-kota:** simulasi penghematan biaya tiket $340+ lewat perbandingan rute.
 - **Matriks akomodasi:** jarak ke lokasi rapat, kestabilan Wi-Fi, dan ketenangan ruang kerja.
 - **Pemetaan zona waktu:** menentukan "golden hours" untuk check-in real-time dengan tim AS.
-- **File:** [travel-itinerary-14-days-asia.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/01-virtual-assistant/travel-itinerary-14-days-asia.md)
+- **File:** [travel-itinerary-14-days-asia.md](https://github.com/valatris/va-transcription-portfolio/blob/main/01-virtual-assistant/travel-itinerary-14-days-asia.md)
 
 ### Proyek C: CRM Relasional & Pipeline di Notion
 
 - **Implementasi:** database `Contacts`, `Deals` (Kanban: Lead → Qualified → Proposal → Negotiation → Closed-Won), dan `Interaction Logs`.
 - **Otomasi:** pengingat follow-up otomatis berbasis tanggal interaksi terakhir.
 - **Catatan jujur:** ini latihan membangun arsitektur di workspace Notion pribadi, bukan sistem yang sedang berjalan di perusahaan mana pun.
-- **Referensi:** [repo GitHub](https://github.com/latifarxrf/va-transcription-portfolio)
+- **Referensi:** [repo GitHub](https://github.com/valatris/va-transcription-portfolio)
 
 ### Proyek D: Kalender Konten Sosial B2B (30 Hari)
 
 - **Kanal:** LinkedIn dan X (Twitter).
 - **4 pilar konten:** 40% authority/case study, 25% founder journey, 20% industry insight, 15% engagement.
 - **Pipeline produksi:** Idea → Research → Draft → Review → Design → Schedule.
-- **File:** [social-media-content-calendar.csv](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/01-virtual-assistant/social-media-content-calendar.csv)
+- **File:** [social-media-content-calendar.csv](https://github.com/valatris/va-transcription-portfolio/blob/main/01-virtual-assistant/social-media-content-calendar.csv)
 
 ## Bagian 3: Transkripsi Audio & Standar QC (latihan terstruktur)
 
@@ -56,26 +56,26 @@
 - **Profil audio:** diskusi neuroscience padat (jalur dopamin, regulasi reseptor).
 - **Gaya:** Clean Verbatim — filler dihapus, jeda natural dan keutuhan gramatikal tetap dijaga.
 - **Rasio produktivitas:** 3,5 : 1 (18 menit pengerjaan untuk 5 menit audio, termasuk QC 2-pass).
-- **File:** [sample-1-podcast-clean-verbatim.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/02-transcription/sample-1-podcast-clean-verbatim.md)
+- **File:** [sample-1-podcast-clean-verbatim.md](https://github.com/valatris/va-transcription-portfolio/blob/main/02-transcription/sample-1-podcast-clean-verbatim.md)
 
 ### Sample 2: Wawancara Bisnis Bilingual (English–Indonesia)
 
 - **Profil audio:** founder fintech dengan code-switching antara jargon teknis Inggris dan percakapan Indonesia.
 - **Deliverable:** transkrip dialog lengkap + glosarium istilah baku (P2P lending, regulasi OJK, arsitektur microservices).
-- **File:** [sample-2-bilingual-tech-interview.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/02-transcription/sample-2-bilingual-tech-interview.md)
+- **File:** [sample-2-bilingual-tech-interview.md](https://github.com/valatris/va-transcription-portfolio/blob/main/02-transcription/sample-2-bilingual-tech-interview.md)
 
 ### Sample 3: Dikte Medis (Format SOAP Note)
 
 - **Skenario:** kasus kardologi akut (STEMI / infark miokard).
 - **Format:** SOAP Note (Subjective, Objective, Assessment, Plan) dengan verifikasi dosis obat, tanda vital, dan terminologi medis.
-- **File:** [sample-3-medical-soap-note.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/02-transcription/sample-3-medical-soap-note.md)
+- **File:** [sample-3-medical-soap-note.md](https://github.com/valatris/va-transcription-portfolio/blob/main/02-transcription/sample-3-medical-soap-note.md)
 
 ### Metode QC 2-Pass
 
 1. **Pass 1 (Drafting):** playback 0,75x–1,0x dengan foot pedal; menangkap seluruh dialog, penandaan speaker, dan tagging bagian tidak jelas sebagai `[inaudible HH:MM:SS]`.
 2. **Pass 2 (Verifikasi & Styling):** dengarkan ulang pada kecepatan normal, cek nama orang & istilah teknis, rapikan format, dan validasi keselarasan timestamp tiap 30 detik.
 
-- **File:** [transcription-style-guide-sop.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/02-transcription/transcription-style-guide-sop.md)
+- **File:** [transcription-style-guide-sop.md](https://github.com/valatris/va-transcription-portfolio/blob/main/02-transcription/transcription-style-guide-sop.md)
 
 ## Bagian 4: Data Entry & Pemrosesan Data (simulasi)
 
@@ -86,7 +86,7 @@
 - **Target persona:** direktur SDM / head of people di perusahaan teknologi AS (200–1.000 karyawan).
 - **Tools yang dipakai saat latihan:** Apollo.io, LinkedIn Sales Navigator, Hunter.io, Google Sheets.
 - **Hasil:** 500 baris terstruktur, email bisnis terverifikasi (simulasi), job title dan company size dinormalisasi.
-- **File:** [b2b-lead-list-sample-500.csv](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/03-data-entry-and-processing/b2b-lead-list-sample-500.csv)
+- **File:** [b2b-lead-list-sample-500.csv](https://github.com/valatris/va-transcription-portfolio/blob/main/03-data-entry-and-processing/b2b-lead-list-sample-500.csv)
 
 ### Proyek B: Invoice Tracker & QC — 3-Way Match Workbook
 
@@ -99,7 +99,7 @@
 - **Hasil kunci (simulasi):** 11 transaksi, 9 exact match, 2 flagged → `INV-FTC-10941` (fuel surcharge +US$25) dan `INV-NWS-48210` (GRN tidak ada, nominal sama PO tapi dokumen penerimaan tidak terlampir).
 - **Stack teknis:** formula Excel saja (INDEX/MATCH, IF/OR, COUNTIF, SUMIF, TEXT, cross-sheet reference). Zero VBA, zero Power Query — fully auditable.
 - **File di repo:**
-  - `03-data-entry-and-processing/invoice-tracker-qc.xlsx` — workbook ([view-only raw link](https://github.com/latifarxrf/va-transcription-portfolio/raw/main/03-data-entry-and-processing/invoice-tracker-qc.xlsx))
+  - `03-data-entry-and-processing/invoice-tracker-qc.xlsx` — workbook ([view-only raw link](https://github.com/valatris/va-transcription-portfolio/raw/main/03-data-entry-and-processing/invoice-tracker-qc.xlsx))
   - `03-data-entry-and-processing/invoice-tracker-qc-perlu-dicek.png` — screenshot tab Perlu Dicek
   - `03-data-entry-and-processing/build-invoice-tracker.ps1` — script build workbook
   - `03-data-entry-and-processing/export-screenshot.ps1` — script export screenshot
@@ -108,7 +108,7 @@
 
 - **Scope:** membersihkan data survei kepuasan pelanggan yang noisy sebelum analisis.
 - **Pipeline Python:** de-duplikasi, deteksi pola straight-lining, konsistensi logika antar jawaban, normalisasi encoding UTF-8.
-- **File:** [survey_cleaning_pipeline.py](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/03-data-entry-and-processing/survey_cleaning_pipeline.py) · [survey-cleaning-report.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/03-data-entry-and-processing/survey-cleaning-report.md)
+- **File:** [survey_cleaning_pipeline.py](https://github.com/valatris/va-transcription-portfolio/blob/main/03-data-entry-and-processing/survey_cleaning_pipeline.py) · [survey-cleaning-report.md](https://github.com/valatris/va-transcription-portfolio/blob/main/03-data-entry-and-processing/survey-cleaning-report.md)
 
 ## Bagian 5: Tools & Teknologi
 
@@ -130,7 +130,7 @@
 | Keypad numerik (10-key) | 65 WPM | Latihan input data numerik |
 | Rasio transkripsi audio | 3,5 : 1 | Express Scribe + foot pedal |
 
-- **File:** [typing-speed-benchmarks.md](https://github.com/latifarxrf/va-transcription-portfolio/blob/main/03-data-entry-and-processing/typing-speed-benchmarks.md)
+- **File:** [typing-speed-benchmarks.md](https://github.com/valatris/va-transcription-portfolio/blob/main/03-data-entry-and-processing/typing-speed-benchmarks.md)
 
 ### Rates Awal & Model Kerja
 
@@ -147,9 +147,8 @@
 ## Bagian 7: Kontak & Langkah Berikutnya
 
 - **Email:** [farhan.nur.huda092@gmail.com](mailto:farhan.nur.huda092@gmail.com)
-- **WhatsApp:** +62 856-0485-5862 (wa.me/6285604855862)
-- **Portfolio lengkap (file proyek, dataset & skrip):** [github.com/latifarxrf/va-transcription-portfolio](https://github.com/latifarxrf/va-transcription-portfolio)
-- **GitHub profile:** [github.com/latifarxrf](https://github.com/latifarxrf)
+- **Portfolio lengkap (file proyek, dataset & skrip):** [github.com/valatris/va-transcription-portfolio](https://github.com/valatris/va-transcription-portfolio)
+- **GitHub profile:** [github.com/valatris-fr](https://github.com/valatris-fr)
 - **Langkah berikutnya:** kirim detail scope beserta contoh audio atau spreadsheet, lalu saya kerjakan paid trial 5 jam untuk verifikasi kecepatan, akurasi, dan workflow.
 
 > Ingat: portofolio ini berisi latihan terstruktur dan simulasi. Klien pertama saya akan menilai saya lewat trial, bukan lewat portofolio.

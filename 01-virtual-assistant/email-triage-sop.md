@@ -1,6 +1,6 @@
 # Standard Operating Procedure (SOP): Executive Email Triage & Inbox Zero System
 
-**Author:** Latifar (@latifarxrf)  
+**Author:** Valatris (@valatris-fr)  
 **Role:** Executive Virtual Assistant  
 **Target:** Senior Executives receiving 50–100 emails/day  
 **Goal:** Maintain Inbox Zero daily, 0 missed client inquiries, response latency under 2 hours during business hours.

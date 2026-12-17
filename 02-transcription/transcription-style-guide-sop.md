@@ -1,6 +1,6 @@
 # Transcription Style Guide & Standard Operating Procedure (SOP)
 
-**Prepared by:** Latifar (@latifarxrf)  
+**Prepared by:** Valatris (@valatris-fr)  
 **Standard Benchmarks:** Conforms to Rev, TranscribeMe, and AHDI (Association for Healthcare Documentation Integrity) formatting standards.
 
 ---

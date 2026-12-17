@@ -1,6 +1,6 @@
 # Executive Calendar Management & Multi-Timezone Strategy
 
-**Author:** Latifar (@latifarxrf)  
+**Author:** Valatris (@valatris-fr)  
 **Scope:** Managing CEO / Founder calendars across US (EST/PST) & Asia-Pacific (GMT+7, SGT, JST)  
 **Primary Objectives:** Protect uninterrupted deep work, eliminate double-bookings, ensure zero schedule fatigue.
 

@@ -1,6 +1,6 @@
 # Typing Speed & Accuracy Benchmark Documentation
 
-**Candidate:** Latifar (@latifarxrf)  
+**Candidate:** Valatris (@valatris-fr)  
 **Role Category:** Data Entry Specialist / Audio Transcriptionist  
 **Measurement Dates:** November 2024  
 **Hardware Used:** Mechanical Keyboard (Gateron Brown Switches, tactile feedback for high-accuracy touch typing)

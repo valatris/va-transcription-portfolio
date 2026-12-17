@@ -2,7 +2,7 @@
 
 **Dataset:** Annual Customer Satisfaction Survey  
 **Initial Sample Size:** 2,500 Raw Records  
-**Data Processing Specialist:** Latifar (@latifarxrf)  
+**Data Processing Specialist:** Valatris (@valatris-fr)  
 **Tools Applied:** Python (Pandas, NumPy), Jupyter Notebook, Excel Power Query  
 **Final Quality Score:** 99.8% Analysis-Ready Consistency
 
